@@ -18,7 +18,7 @@
 | /api/follows/:id                                    | GET    | 指定したIDのフォローを取得します。                          |
 | /api/follows/:id                                    | DELETE | 指定したIDのフォローを解除します。                          |
 
-<p><strong>マイレシピ関連API</strong></p>
+<p><strong>レシピ関連API</strong></p>
 
 
 | エンドポイント                         | メソッド | 説明                                                    |
